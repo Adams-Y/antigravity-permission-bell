@@ -1,0 +1,4 @@
+{
+  "name": "permission-bell",
+  "description": "Local Windows sound alerts when Antigravity tool calls wait beyond threshold for permission."
+}

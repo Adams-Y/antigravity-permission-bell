@@ -1,0 +1,46 @@
+{
+  "enabled": true,
+  "defaultProfile": "balanced",
+  "profiles": {
+    "strict": {
+      "delayMs": 1500,
+      "repeatIntervalMs": 60000,
+      "maxRepeats": 5,
+      "soundMode": "single",
+      "firstSoundPath": "Windows Exclamation.wav",
+      "repeatSoundPath": "Windows Exclamation.wav"
+    },
+    "balanced": {
+      "delayMs": 2000,
+      "repeatIntervalMs": 60000,
+      "maxRepeats": 5,
+      "soundMode": "two_tier",
+      "firstSoundPath": "Windows Notify.wav",
+      "repeatSoundPath": "Windows Exclamation.wav"
+    },
+    "relaxed": {
+      "delayMs": 4500,
+      "repeatIntervalMs": 60000,
+      "maxRepeats": 5,
+      "soundMode": "single",
+      "firstSoundPath": "Windows Exclamation.wav",
+      "repeatSoundPath": "Windows Exclamation.wav"
+    }
+  },
+  "workspaceProfiles": {
+    "C:\\Projects\\critical-repo": "strict",
+    "D:\\Workspaces\\sandbox": "relaxed"
+  },
+  "maxConcurrentWatchers": 16,
+  "conversationMergeMs": 2500,
+  "staleStateMaxAgeMinutes": 15,
+  "watchedTools": [
+    "run_command",
+    "write_file",
+    "edit_file",
+    "read_file"
+  ],
+  "stopSoundEnabled": false,
+  "stopSoundPath": "Windows Notify.wav",
+  "debugMetadataLog": false
+}
